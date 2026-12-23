@@ -1,7 +1,8 @@
 # ==========================================
 # Fake News Detection Project
 # ==========================================
-
+#setwd("E:\\\\university\\\\Semesters\\\\Fifth semester\\\\Statistical inference\\\\project")
+#getwd()
 # 1. Load Required Libraries
 
 library(dplyr)
@@ -325,3 +326,5 @@ head(imp[order(-imp[, 1]), , drop = FALSE], 10)
 
 # Importance plot (base R)
 varImpPlot(rf_model, n.var = 15, main = "Random Forest: Top 15 Features")
+
+

@@ -3,3 +3,6 @@ Fake_news_detection.txt
 
 #igonre project file.txt
 statt.txt
+
+#ignore all_results.R
+all_results.RData
