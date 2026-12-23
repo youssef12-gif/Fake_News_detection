@@ -1,0 +1,13 @@
+Project 1: Fake News Detection 
+Do you trust all the news you hear from social media? All news are not real, right? So we  need to detect the news data to know the new if it is fake or real news.  
+Steps to complete the project: 
+∙ Download the dataset named “news” and import it into R. 
+∙ Clean the data by removing any unnecessary columns or rows, and fixing any errors or  inconsistencies. 
+∙ Use R libraries to manipulate the data and create new features if necessary. ∙ Use R libraries \o build a classification model that detect the news based on the selected  features. 
+∙ Evaluate the accuracy of the model . 
+∙ Experiment with different machine learning algorithms (more than one Classification  algorithm) to see which one performs best. 
+2 models must be implement from the lab content 
+another 2 models implemented using AI tools (make sure you understand the code and how the model u chose work)
+∙ Explore the impact of different features on the detect news data by removing or adding  variables to the model. 
+ Present the findings of the project in a written report.
+Make sure to visualize the relation between variables and the results with the graphs covered in the lab
